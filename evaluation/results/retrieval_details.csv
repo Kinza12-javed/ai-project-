@@ -1,0 +1,121 @@
+method,question,hit_rate@5,recall@5,precision@5,mrr,time_ms
+dense,How many days of paid annual leave do full-time staff get?,1.0,1.0,0.2,1.0,37.3
+dense,What am I paid if I work on a bank holiday?,1.0,1.0,0.2,0.3333333333333333,33.4
+dense,Can I keep holiday days that I did not use?,1.0,1.0,0.2,1.0,34.8
+dense,When do I need a doctor's note?,1.0,1.0,0.2,0.5,28.3
+dense,How long is full salary paid during illness after the first year of service?,1.0,1.0,0.2,1.0,27.9
+dense,How much time off does a father get when a baby is born?,1.0,1.0,0.2,1.0,34.3
+dense,How many days a week can staff work from home?,1.0,1.0,0.2,1.0,30.2
+dense,What is the maximum hotel price in a capital city?,1.0,1.0,0.2,1.0,34.3
+dense,When will the Trust pay for a taxi?,1.0,1.0,0.2,1.0,30.4
+dense,What happens if I quit soon after the Trust paid for an expensive qualification?,0.0,0.0,0.0,0.0,35.1
+dense,What should I do if a journalist asks about a library member?,1.0,1.0,0.2,1.0,25.7
+dense,How long is the notice period for managers?,1.0,1.0,0.2,0.3333333333333333,28.9
+dense,Which structures are found in plant cells but not in animal cells?,1.0,1.0,0.2,1.0,32.8
+dense,Why does a plant droop when it is not watered?,1.0,1.0,0.2,1.0,34.0
+dense,Why do leaves look green?,1.0,1.0,0.2,1.0,32.0
+dense,What does rubisco do?,1.0,1.0,0.2,0.5,34.5
+dense,What are the differences between xylem and phloem?,1.0,1.0,0.2,1.0,25.8
+dense,Which weather makes a plant lose water vapour faster?,1.0,1.0,0.2,0.25,34.8
+dense,What are the signs of magnesium deficiency?,1.0,1.0,0.2,1.0,31.4
+dense,How do peas get nitrogen from the air?,1.0,1.0,0.2,1.0,34.3
+dense,What does a seed need to start growing?,1.0,1.0,0.2,1.0,37.4
+dense,Why does a shoot bend towards a window?,1.0,1.0,0.2,1.0,29.7
+dense,How many bicycle trips were made per working day in 2025?,1.0,1.0,0.2,0.2,31.3
+dense,Why was the tunnel at the station delayed?,1.0,1.0,0.2,1.0,34.4
+dense,How much do students pay for a year of LarkBike?,1.0,1.0,0.2,0.5,47.4
+dense,"What did the city do about stolen shared bicycles, and did it work?",1.0,1.0,0.2,1.0,38.1
+dense,Where do most cycling accidents happen?,1.0,1.0,0.2,1.0,32.8
+dense,What effect did the early green light for cyclists have?,1.0,1.0,0.2,1.0,33.2
+dense,How much carbon dioxide did cycling save?,1.0,1.0,0.2,1.0,35.2
+dense,How much money is approved for cycling next year?,1.0,1.0,0.4,1.0,30.9
+bm25,How many days of paid annual leave do full-time staff get?,1.0,1.0,0.2,1.0,11.3
+bm25,What am I paid if I work on a bank holiday?,1.0,1.0,0.2,1.0,12.7
+bm25,Can I keep holiday days that I did not use?,0.0,0.0,0.0,0.0,11.2
+bm25,When do I need a doctor's note?,1.0,1.0,0.2,1.0,13.7
+bm25,How long is full salary paid during illness after the first year of service?,1.0,1.0,0.2,1.0,10.4
+bm25,How much time off does a father get when a baby is born?,0.0,0.0,0.0,0.0,6.0
+bm25,How many days a week can staff work from home?,1.0,1.0,0.2,1.0,13.1
+bm25,What is the maximum hotel price in a capital city?,1.0,1.0,0.2,1.0,12.3
+bm25,When will the Trust pay for a taxi?,1.0,1.0,0.2,0.3333333333333333,10.1
+bm25,What happens if I quit soon after the Trust paid for an expensive qualification?,1.0,1.0,0.2,1.0,6.3
+bm25,What should I do if a journalist asks about a library member?,1.0,1.0,0.2,1.0,9.1
+bm25,How long is the notice period for managers?,1.0,1.0,0.2,1.0,8.3
+bm25,Which structures are found in plant cells but not in animal cells?,1.0,1.0,0.2,1.0,6.3
+bm25,Why does a plant droop when it is not watered?,1.0,1.0,0.2,0.5,13.2
+bm25,Why do leaves look green?,1.0,1.0,0.2,1.0,12.3
+bm25,What does rubisco do?,1.0,1.0,0.2,1.0,5.9
+bm25,What are the differences between xylem and phloem?,1.0,1.0,0.2,1.0,12.0
+bm25,Which weather makes a plant lose water vapour faster?,1.0,1.0,0.2,1.0,6.0
+bm25,What are the signs of magnesium deficiency?,1.0,1.0,0.2,1.0,9.6
+bm25,How do peas get nitrogen from the air?,1.0,1.0,0.2,0.5,6.7
+bm25,What does a seed need to start growing?,1.0,1.0,0.2,1.0,11.6
+bm25,Why does a shoot bend towards a window?,1.0,1.0,0.2,1.0,12.5
+bm25,How many bicycle trips were made per working day in 2025?,1.0,1.0,0.2,1.0,7.8
+bm25,Why was the tunnel at the station delayed?,1.0,1.0,0.2,1.0,8.6
+bm25,How much do students pay for a year of LarkBike?,1.0,1.0,0.2,1.0,7.9
+bm25,"What did the city do about stolen shared bicycles, and did it work?",0.0,0.0,0.0,0.0,13.9
+bm25,Where do most cycling accidents happen?,1.0,1.0,0.2,1.0,7.7
+bm25,What effect did the early green light for cyclists have?,1.0,1.0,0.2,0.5,12.9
+bm25,How much carbon dioxide did cycling save?,1.0,1.0,0.2,1.0,7.6
+bm25,How much money is approved for cycling next year?,1.0,1.0,0.4,1.0,11.3
+hybrid,How many days of paid annual leave do full-time staff get?,1.0,1.0,0.2,1.0,40.9
+hybrid,What am I paid if I work on a bank holiday?,1.0,1.0,0.2,1.0,34.7
+hybrid,Can I keep holiday days that I did not use?,1.0,1.0,0.2,0.5,32.8
+hybrid,When do I need a doctor's note?,1.0,1.0,0.2,1.0,38.4
+hybrid,How long is full salary paid during illness after the first year of service?,1.0,1.0,0.2,1.0,43.6
+hybrid,How much time off does a father get when a baby is born?,1.0,1.0,0.2,0.25,39.9
+hybrid,How many days a week can staff work from home?,1.0,1.0,0.2,1.0,44.3
+hybrid,What is the maximum hotel price in a capital city?,1.0,1.0,0.2,1.0,40.5
+hybrid,When will the Trust pay for a taxi?,1.0,1.0,0.2,0.5,37.7
+hybrid,What happens if I quit soon after the Trust paid for an expensive qualification?,1.0,1.0,0.2,0.2,46.0
+hybrid,What should I do if a journalist asks about a library member?,1.0,1.0,0.2,1.0,40.6
+hybrid,How long is the notice period for managers?,1.0,1.0,0.2,0.5,47.2
+hybrid,Which structures are found in plant cells but not in animal cells?,1.0,1.0,0.2,1.0,43.5
+hybrid,Why does a plant droop when it is not watered?,1.0,1.0,0.2,1.0,54.6
+hybrid,Why do leaves look green?,1.0,1.0,0.2,1.0,42.2
+hybrid,What does rubisco do?,1.0,1.0,0.2,1.0,40.0
+hybrid,What are the differences between xylem and phloem?,1.0,1.0,0.2,1.0,41.7
+hybrid,Which weather makes a plant lose water vapour faster?,1.0,1.0,0.2,0.5,44.9
+hybrid,What are the signs of magnesium deficiency?,1.0,1.0,0.2,1.0,40.8
+hybrid,How do peas get nitrogen from the air?,1.0,1.0,0.2,1.0,86.5
+hybrid,What does a seed need to start growing?,1.0,1.0,0.2,1.0,41.8
+hybrid,Why does a shoot bend towards a window?,1.0,1.0,0.2,1.0,37.7
+hybrid,How many bicycle trips were made per working day in 2025?,1.0,1.0,0.2,0.3333333333333333,44.1
+hybrid,Why was the tunnel at the station delayed?,1.0,1.0,0.2,1.0,39.3
+hybrid,How much do students pay for a year of LarkBike?,1.0,1.0,0.2,0.5,46.4
+hybrid,"What did the city do about stolen shared bicycles, and did it work?",1.0,1.0,0.2,0.3333333333333333,47.6
+hybrid,Where do most cycling accidents happen?,1.0,1.0,0.2,1.0,40.6
+hybrid,What effect did the early green light for cyclists have?,1.0,1.0,0.2,1.0,33.1
+hybrid,How much carbon dioxide did cycling save?,1.0,1.0,0.2,1.0,33.1
+hybrid,How much money is approved for cycling next year?,1.0,1.0,0.4,1.0,44.4
+hybrid_rerank,How many days of paid annual leave do full-time staff get?,1.0,1.0,0.2,1.0,1143.4
+hybrid_rerank,What am I paid if I work on a bank holiday?,1.0,1.0,0.2,0.5,1159.6
+hybrid_rerank,Can I keep holiday days that I did not use?,1.0,1.0,0.2,1.0,1140.4
+hybrid_rerank,When do I need a doctor's note?,1.0,1.0,0.2,1.0,1187.8
+hybrid_rerank,How long is full salary paid during illness after the first year of service?,1.0,1.0,0.2,1.0,1235.3
+hybrid_rerank,How much time off does a father get when a baby is born?,1.0,1.0,0.2,1.0,1178.5
+hybrid_rerank,How many days a week can staff work from home?,1.0,1.0,0.2,1.0,1176.5
+hybrid_rerank,What is the maximum hotel price in a capital city?,1.0,1.0,0.2,1.0,1210.2
+hybrid_rerank,When will the Trust pay for a taxi?,1.0,1.0,0.2,1.0,1184.8
+hybrid_rerank,What happens if I quit soon after the Trust paid for an expensive qualification?,1.0,1.0,0.2,1.0,1196.6
+hybrid_rerank,What should I do if a journalist asks about a library member?,1.0,1.0,0.2,1.0,1183.9
+hybrid_rerank,How long is the notice period for managers?,1.0,1.0,0.2,0.5,1147.8
+hybrid_rerank,Which structures are found in plant cells but not in animal cells?,1.0,1.0,0.2,1.0,1239.1
+hybrid_rerank,Why does a plant droop when it is not watered?,1.0,1.0,0.2,0.25,1223.4
+hybrid_rerank,Why do leaves look green?,1.0,1.0,0.2,1.0,1119.4
+hybrid_rerank,What does rubisco do?,1.0,1.0,0.2,1.0,1130.1
+hybrid_rerank,What are the differences between xylem and phloem?,1.0,1.0,0.2,1.0,1274.1
+hybrid_rerank,Which weather makes a plant lose water vapour faster?,1.0,1.0,0.2,1.0,1148.1
+hybrid_rerank,What are the signs of magnesium deficiency?,1.0,1.0,0.2,1.0,1129.8
+hybrid_rerank,How do peas get nitrogen from the air?,1.0,1.0,0.2,1.0,1127.5
+hybrid_rerank,What does a seed need to start growing?,1.0,1.0,0.2,1.0,1203.3
+hybrid_rerank,Why does a shoot bend towards a window?,1.0,1.0,0.2,1.0,1247.2
+hybrid_rerank,How many bicycle trips were made per working day in 2025?,1.0,1.0,0.2,1.0,1193.7
+hybrid_rerank,Why was the tunnel at the station delayed?,1.0,1.0,0.2,1.0,1142.6
+hybrid_rerank,How much do students pay for a year of LarkBike?,1.0,1.0,0.2,0.5,1207.3
+hybrid_rerank,"What did the city do about stolen shared bicycles, and did it work?",1.0,1.0,0.2,0.3333333333333333,1210.6
+hybrid_rerank,Where do most cycling accidents happen?,1.0,1.0,0.2,1.0,1152.5
+hybrid_rerank,What effect did the early green light for cyclists have?,1.0,1.0,0.2,1.0,1189.6
+hybrid_rerank,How much carbon dioxide did cycling save?,1.0,1.0,0.2,1.0,1183.9
+hybrid_rerank,How much money is approved for cycling next year?,1.0,1.0,0.4,1.0,1201.8

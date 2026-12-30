@@ -1,0 +1,4 @@
+threshold,value,answerable_at_or_above,unanswerable_below
+refuse_below,0.00019,30/30,6/10
+confidence_medium,0.0076,25/30,7/10
+confidence_high,0.3572,16/30,9/10

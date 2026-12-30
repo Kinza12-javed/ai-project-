@@ -1,0 +1,5 @@
+method,questions,hit_rate@5,recall@5,precision@5,mrr,median_time_ms
+dense,30,0.967,0.967,0.2,0.821,33.3
+bm25,30,0.9,0.9,0.187,0.828,10.2
+hybrid,30,1.0,1.0,0.207,0.821,41.3
+hybrid_rerank,30,1.0,1.0,0.207,0.903,1184.3

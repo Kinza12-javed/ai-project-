@@ -1,0 +1,11 @@
+# Files that must never be committed: secrets, packages, caches and user data.
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.cache/
+backend/data/
+*.log
+.backup/

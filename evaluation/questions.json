@@ -1,0 +1,563 @@
+{
+  "about": "Questions for the comparison. 'evidence' lists exact passages from the document; pages are added by make_samples.py. Questions without evidence cannot be answered from the document. 'tune' is only used to choose thresholds, 'test' only for the final results.",
+  "tune": [
+    {
+      "document": "staff_handbook",
+      "question": "How long is the lunch break?",
+      "answer": "45 minutes, unpaid",
+      "evidence": [
+        "unpaid lunch break of 45 minutes"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How much notice must I give for a week of holiday?",
+      "answer": "At least four weeks",
+      "evidence": [
+        "a week or longer needs at least four weeks of notice"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "Who must be told about a lost laptop, and how quickly?",
+      "answer": "The IT desk, within two hours of discovery",
+      "evidence": [
+        "reported to the IT desk within two hours of discovery"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "What is the plant cell wall made of?",
+      "answer": "Mainly cellulose",
+      "evidence": [
+        "The cell wall is made mainly of cellulose"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Where does the Calvin cycle take place?",
+      "answer": "In the stroma",
+      "evidence": [
+        "Calvin cycle, which takes place in the stroma"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Why do bananas ripen faster next to ripe fruit?",
+      "answer": "Ripe fruit gives off ethylene, a gas that makes fruit ripen",
+      "evidence": [
+        "Ethylene is a gas that makes fruit ripen"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How long is the whole cycle network now?",
+      "answer": "126 kilometres",
+      "evidence": [
+        "total network is now 126 kilometres long"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How many bicycles can the station garage hold?",
+      "answer": "640",
+      "evidence": [
+        "guarded bicycle garage at Central Station holds 640 bicycles"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "What will be cut first if there is not enough money?",
+      "answer": "The lighting project",
+      "evidence": [
+        "If money becomes short, the lighting project"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How many children learned to cycle at school?",
+      "answer": "3,800 children in 41 primary schools",
+      "evidence": [
+        "Cycling lessons were given to 3,800 children"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "Does the Trust offer free gym membership?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What is the salary of a branch manager?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "How do mosses reproduce with spores?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Who discovered penicillin?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "cycling_report",
+      "question": "How many electric scooters are there in Larkton?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "cycling_report",
+      "question": "What is the capital of Australia?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    }
+  ],
+  "test": [
+    {
+      "document": "staff_handbook",
+      "question": "How many days of paid annual leave do full-time staff get?",
+      "answer": "26 days, rising to 30 after five years of service",
+      "evidence": [
+        "Full-time staff receive 26 days of paid annual leave each year",
+        "After five years of service the allowance rises to 30 days"
+      ],
+      "pages": [
+        1,
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What am I paid if I work on a bank holiday?",
+      "answer": "Double the normal hourly rate",
+      "evidence": [
+        "Work on a public holiday is voluntary and is paid at double the normal hourly rate"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "Can I keep holiday days that I did not use?",
+      "answer": "Up to five days, used before 30 June",
+      "evidence": [
+        "Up to five days of unused leave can be carried into the next leave year"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "When do I need a doctor's note?",
+      "answer": "From the eighth day of absence",
+      "evidence": [
+        "A doctor's note is required from the eighth day"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How long is full salary paid during illness after the first year of service?",
+      "answer": "Twelve weeks, then half salary for twelve more",
+      "evidence": [
+        "it pays full salary for twelve weeks and half salary"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How much time off does a father get when a baby is born?",
+      "answer": "Three weeks of paid leave within six months",
+      "evidence": [
+        "Partners may take three weeks of paid leave"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How many days a week can staff work from home?",
+      "answer": "Up to two days",
+      "evidence": [
+        "may work from home for up to two days per week"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What is the maximum hotel price in a capital city?",
+      "answer": "150 euros per night",
+      "evidence": [
+        "150 euros in a capital city"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "When will the Trust pay for a taxi?",
+      "answer": "After 21:00 or when carrying heavy equipment",
+      "evidence": [
+        "Taxis are only repaid after 21:00"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What happens if I quit soon after the Trust paid for an expensive qualification?",
+      "answer": "Half the cost must be repaid if it was over 2,000 euros and you leave within twelve months",
+      "evidence": [
+        "half of the cost must be repaid"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What should I do if a journalist asks about a library member?",
+      "answer": "Pass the request to the data protection officer",
+      "evidence": [
+        "Requests from the police or from journalists are passed to the data protection officer"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How long is the notice period for managers?",
+      "answer": "Three months after probation",
+      "evidence": [
+        "the notice period is two months for staff and three months for managers"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Which structures are found in plant cells but not in animal cells?",
+      "answer": "Cell wall, chloroplasts and a large central vacuole",
+      "evidence": [
+        "a cell wall, chloroplasts and a large central vacuole"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Why does a plant droop when it is not watered?",
+      "answer": "It loses turgor pressure",
+      "evidence": [
+        "loses too much water also loses turgor pressure"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Why do leaves look green?",
+      "answer": "Chlorophyll absorbs red and blue light and reflects green light",
+      "evidence": [
+        "reflects green light, which is why leaves look green"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "What does rubisco do?",
+      "answer": "It attaches carbon dioxide to a five-carbon sugar",
+      "evidence": [
+        "enzyme rubisco attaches carbon dioxide to a sugar with five carbon atoms"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "What are the differences between xylem and phloem?",
+      "answer": "Xylem carries water and minerals one way in dead cells; phloem carries sugars both ways in living cells",
+      "evidence": [
+        "Xylem carries water and minerals from the roots to the leaves",
+        "Phloem carries dissolved sugars"
+      ],
+      "pages": [
+        2,
+        2
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Which weather makes a plant lose water vapour faster?",
+      "answer": "Warm, dry and windy conditions",
+      "evidence": [
+        "Transpiration is faster in warm, dry and windy conditions"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "What are the signs of magnesium deficiency?",
+      "answer": "Yellow areas between the leaf veins",
+      "evidence": [
+        "A lack of magnesium causes yellow areas between the leaf veins"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "How do peas get nitrogen from the air?",
+      "answer": "Rhizobium bacteria in root nodules change it into ammonia",
+      "evidence": [
+        "Bacteria called Rhizobium live inside the nodules"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "What does a seed need to start growing?",
+      "answer": "Water, oxygen and a suitable temperature",
+      "evidence": [
+        "A seed needs water, oxygen and a suitable temperature to germinate"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "Why does a shoot bend towards a window?",
+      "answer": "Auxin collects on the shaded side, where cells grow longer",
+      "evidence": [
+        "auxin collects on the shaded side of the shoot"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How many bicycle trips were made per working day in 2025?",
+      "answer": "18,400 on average",
+      "evidence": [
+        "An average of 18,400 bicycle trips were made each working day"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "Why was the tunnel at the station delayed?",
+      "answer": "Old water pipes were found during digging",
+      "evidence": [
+        "delayed because old water pipes were found during digging"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How much do students pay for a year of LarkBike?",
+      "answer": "25 euros",
+      "evidence": [
+        "students pay 25 euros"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "What did the city do about stolen shared bicycles, and did it work?",
+      "answer": "Stronger locks were installed in August and thefts fell by half",
+      "evidence": [
+        "After stronger locks were installed in August, thefts fell by half"
+      ],
+      "pages": [
+        1
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "Where do most cycling accidents happen?",
+      "answer": "At junctions, 58 percent",
+      "evidence": [
+        "Most accidents, 58 percent, happened at junctions"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "What effect did the early green light for cyclists have?",
+      "answer": "Accidents at these junctions fell by 31 percent",
+      "evidence": [
+        "accidents fell by 31 percent"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How much carbon dioxide did cycling save?",
+      "answer": "4,100 tonnes in 2025",
+      "evidence": [
+        "cycling avoided 4,100 tonnes of carbon dioxide in 2025"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "cycling_report",
+      "question": "How much money is approved for cycling next year?",
+      "answer": "8.5 million euros for 2026",
+      "evidence": [
+        "The council has approved 8.5 million euros for cycling in 2026"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "document": "staff_handbook",
+      "question": "How many days of leave are given for getting married?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "staff_handbook",
+      "question": "Which pension scheme does the Trust use?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "staff_handbook",
+      "question": "Are dogs allowed in the staff office?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "staff_handbook",
+      "question": "What is the boiling point of nitrogen?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "How do cactus spines develop?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "How many chromosomes does wheat have?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "plant_biology_notes",
+      "question": "When was the printing press invented?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "cycling_report",
+      "question": "How many bus passengers were there in 2025?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "cycling_report",
+      "question": "What is the name of the mayor of Larkton?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "document": "cycling_report",
+      "question": "How do I bake sourdough bread?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Python packages for the VeriDoc backend (install into backend/.venv).
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+pydantic-settings==2.16.4
+pymupdf==2.3
+sentence-transformers==6.3.0
+torch==2.16.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+httpx==0.29.0
+piper-tts==1.9.3
+onnx==1.24.0
+pytest==9.2.0
+matplotlib==3.11.2

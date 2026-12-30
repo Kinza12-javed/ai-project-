@@ -1,0 +1,51 @@
+/* VeriDoc design system: colours, fonts, corners and shadows used by Tailwind. */
+@import "tailwindcss";
+
+@theme {
+  --color-app: #f3f6fb; /* cool mist */
+  --color-card: #ffffff;
+  --color-ink: #14213d; /* the teacher's navy shirt */
+  --color-ink-soft: #4a5672;
+  --color-line: #dbe2ee;
+  --color-primary: #8a3f2b; /* her chestnut hair */
+  --color-proof: #ffd166; /* marigold: always means "this is the source" */
+  --color-high: #17714a;
+  --color-medium: #8f5600;
+  --color-low: #b3293d;
+  --font-heading: "Bricolage Grotesque Variable", sans-serif;
+  --font-body: "Figtree Variable", sans-serif;
+  --radius-card: 20px;
+  --shadow-soft: 0 10px 36px rgb(20 33 61 / 0.09);
+  --shadow-bar: 0 14px 44px rgb(20 33 61 / 0.16);
+}
+
+@layer base {
+  body { @apply bg-app text-ink font-body; }
+  h1, h2, h3 { @apply font-heading font-semibold; }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* The end of the conversation fades out just above the question bar. */
+.fade-bottom { mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent); }
+
+/* While an answer is prepared, a marker runs over the empty lines. */
+.marker-sweep { animation: marker-sweep 1.8s ease-in-out infinite; }
+@keyframes marker-sweep { 0% { transform: scaleX(0); } 45%, 60% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+
+/* The small moving pictures of the three games. */
+.preview-road { animation: preview-road 0.9s linear infinite; }
+@keyframes preview-road { to { stroke-dashoffset: -30; } }
+.preview-gate { animation: preview-gate 3.2s ease-in infinite; }
+@keyframes preview-gate { from { transform: scale(0.3); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { transform: scale(1.15); opacity: 0; } }
+.preview-steer { animation: preview-steer 3.2s ease-in-out infinite alternate; }
+@keyframes preview-steer { 0%, 20% { transform: translateX(-70px); } 80%, 100% { transform: translateX(78px); } }
+.preview-fall { animation: preview-fall 4.8s linear infinite; }
+@keyframes preview-fall { from { transform: translateY(-110px); } to { transform: translateY(270px); } }
+.preview-float { animation: preview-float 3.6s ease-in-out infinite alternate; }
+@keyframes preview-float { to { transform: translate(14px, -16px); } }
+.preview-aim { animation: preview-aim 3s ease-in-out infinite alternate; }
+@keyframes preview-aim { from { transform: rotate(-26deg); } to { transform: rotate(26deg); } }
